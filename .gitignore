@@ -1,0 +1,22 @@
+<<<<<<< HEAD
+__pycache__/
+*.py[cod]
+venv/
+env/
+config.py
+*.mp4
+*.h264
+*.pts
+videos/
+upload_queue.json
+*.log
+.DS_Store
+*.swp
+=======
+venv/
+__pycache__/
+.env
+upload_queue.json
+videos/
+*.log
+>>>>>>> c895842 (Improve recording stability, queue reliability, and device sync)
